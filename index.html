@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIGNUP -->
+    <div id="signupDiv">
+        <h2>Signup</h2>
+
+        <input id="signupName" placeholder="Full Name"><br>
+        <input id="signupEmail" placeholder="Email"><br>
+        <input id="signupPassword" type="password" placeholder="Password"><br>
+        <input id="signupConfirmPassword" type="password" placeholder="Confirm Password"><br>
+
+        <button onclick="signup()">Signup</button>
+
+        <p>Already registered? <a href="#" onclick="showLogin()">Login</a></p>
+    </div>
+
+    <!-- LOGIN -->
+    <div id="loginDiv" style="display:none;">
+        <h2>Login</h2>
+
+        <input id="loginEmail" placeholder="Email"><br>
+        <input id="loginPassword" type="password" placeholder="Password"><br>
+
+        <button onclick="login()">Login</button>
+
+        <p>New user? <a href="#" onclick="showSignup()">Signup</a></p>
+    </div>
+
+    <!-- APP -->
+    <div id="appDiv" style="display:none;">
+        <h2>To-Do List</h2>
+
+        <h3 id="welcome"></h3>
+        <button onclick="logout()">Logout</button>
+
+        <input id="title" placeholder="Task Title">
+        <input id="desc" placeholder="Description">
+        <button onclick="addTask()">Add Task</button>
+
+        <h3>Pending Tasks</h3>
+        <div id="pending"></div>
+
+        <h3>Completed Tasks</h3>
+        <div id="completed"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
